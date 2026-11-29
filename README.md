@@ -29,6 +29,7 @@
 | [0056-merge-intervals](https://github.com/KumkumRathore28/DSA-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/KumkumRathore28/DSA-/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/KumkumRathore28/DSA-/tree/master/0063-unique-paths-ii) |
+| [0066-plus-one](https://github.com/KumkumRathore28/DSA-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/KumkumRathore28/DSA-/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/KumkumRathore28/DSA-/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/KumkumRathore28/DSA-/tree/master/0075-sort-colors) |
@@ -137,6 +138,7 @@
 | [0012-integer-to-roman](https://github.com/KumkumRathore28/DSA-/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/KumkumRathore28/DSA-/tree/master/0029-divide-two-integers) |
 | [0062-unique-paths](https://github.com/KumkumRathore28/DSA-/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/KumkumRathore28/DSA-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/KumkumRathore28/DSA-/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/KumkumRathore28/DSA-/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/KumkumRathore28/DSA-/tree/master/0096-unique-binary-search-trees) |
