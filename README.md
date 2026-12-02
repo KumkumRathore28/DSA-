@@ -66,6 +66,7 @@
 | [0307-range-sum-query-mutable](https://github.com/KumkumRathore28/DSA-/tree/master/0307-range-sum-query-mutable) |
 | [0312-burst-balloons](https://github.com/KumkumRathore28/DSA-/tree/master/0312-burst-balloons) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/KumkumRathore28/DSA-/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0321-create-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0321-create-maximum-number) |
 | [0322-coin-change](https://github.com/KumkumRathore28/DSA-/tree/master/0322-coin-change) |
 | [0327-count-of-range-sum](https://github.com/KumkumRathore28/DSA-/tree/master/0327-count-of-range-sum) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/KumkumRathore28/DSA-/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -264,6 +265,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KumkumRathore28/DSA-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/KumkumRathore28/DSA-/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/KumkumRathore28/DSA-/tree/master/0283-move-zeroes) |
+| [0321-create-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0321-create-maximum-number) |
 | [0344-reverse-string](https://github.com/KumkumRathore28/DSA-/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/KumkumRathore28/DSA-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KumkumRathore28/DSA-/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -395,6 +397,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/KumkumRathore28/DSA-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/KumkumRathore28/DSA-/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/KumkumRathore28/DSA-/tree/master/0224-basic-calculator) |
+| [0321-create-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0321-create-maximum-number) |
 | [0394-decode-string](https://github.com/KumkumRathore28/DSA-/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/KumkumRathore28/DSA-/tree/master/0445-add-two-numbers-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/KumkumRathore28/DSA-/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -610,6 +613,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KumkumRathore28/DSA-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/KumkumRathore28/DSA-/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/KumkumRathore28/DSA-/tree/master/0179-largest-number) |
+| [0321-create-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0321-create-maximum-number) |
 | [0330-patching-array](https://github.com/KumkumRathore28/DSA-/tree/master/0330-patching-array) |
 | [0435-non-overlapping-intervals](https://github.com/KumkumRathore28/DSA-/tree/master/0435-non-overlapping-intervals) |
 | [0502-ipo](https://github.com/KumkumRathore28/DSA-/tree/master/0502-ipo) |
@@ -637,6 +641,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/KumkumRathore28/DSA-/tree/master/0042-trapping-rain-water) |
+| [0321-create-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0321-create-maximum-number) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/KumkumRathore28/DSA-/tree/master/0581-shortest-unsorted-continuous-subarray) |
 ## Database
 |  |
