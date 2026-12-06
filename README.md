@@ -73,6 +73,7 @@
 | [0330-patching-array](https://github.com/KumkumRathore28/DSA-/tree/master/0330-patching-array) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KumkumRathore28/DSA-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0377-combination-sum-iv](https://github.com/KumkumRathore28/DSA-/tree/master/0377-combination-sum-iv) |
+| [0414-third-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/KumkumRathore28/DSA-/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/KumkumRathore28/DSA-/tree/master/0417-pacific-atlantic-water-flow) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/KumkumRathore28/DSA-/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
@@ -300,6 +301,7 @@
 | [0242-valid-anagram](https://github.com/KumkumRathore28/DSA-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KumkumRathore28/DSA-/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KumkumRathore28/DSA-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/KumkumRathore28/DSA-/tree/master/0435-non-overlapping-intervals) |
 | [0502-ipo](https://github.com/KumkumRathore28/DSA-/tree/master/0502-ipo) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/KumkumRathore28/DSA-/tree/master/0581-shortest-unsorted-continuous-subarray) |
