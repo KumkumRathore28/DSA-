@@ -78,6 +78,7 @@
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/KumkumRathore28/DSA-/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0435-non-overlapping-intervals](https://github.com/KumkumRathore28/DSA-/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KumkumRathore28/DSA-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/KumkumRathore28/DSA-/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/KumkumRathore28/DSA-/tree/master/0486-predict-the-winner) |
 | [0502-ipo](https://github.com/KumkumRathore28/DSA-/tree/master/0502-ipo) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/KumkumRathore28/DSA-/tree/master/0581-shortest-unsorted-continuous-subarray) |
