@@ -141,6 +141,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/KumkumRathore28/DSA-/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/KumkumRathore28/DSA-/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KumkumRathore28/DSA-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0460-lfu-cache](https://github.com/KumkumRathore28/DSA-/tree/master/0460-lfu-cache) |
 | [0560-subarray-sum-equals-k](https://github.com/KumkumRathore28/DSA-/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/KumkumRathore28/DSA-/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/KumkumRathore28/DSA-/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -577,6 +578,7 @@
 | [0147-insertion-sort-list](https://github.com/KumkumRathore28/DSA-/tree/master/0147-insertion-sort-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/KumkumRathore28/DSA-/tree/master/0237-delete-node-in-a-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/KumkumRathore28/DSA-/tree/master/0445-add-two-numbers-ii) |
+| [0460-lfu-cache](https://github.com/KumkumRathore28/DSA-/tree/master/0460-lfu-cache) |
 | [0725-split-linked-list-in-parts](https://github.com/KumkumRathore28/DSA-/tree/master/0725-split-linked-list-in-parts) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/KumkumRathore28/DSA-/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/KumkumRathore28/DSA-/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -630,6 +632,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/KumkumRathore28/DSA-/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/KumkumRathore28/DSA-/tree/master/0303-range-sum-query-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/KumkumRathore28/DSA-/tree/master/0307-range-sum-query-mutable) |
+| [0460-lfu-cache](https://github.com/KumkumRathore28/DSA-/tree/master/0460-lfu-cache) |
 | [0933-number-of-recent-calls](https://github.com/KumkumRathore28/DSA-/tree/master/0933-number-of-recent-calls) |
 ## Greedy
 |  |
@@ -748,6 +751,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/KumkumRathore28/DSA-/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/KumkumRathore28/DSA-/tree/master/0460-lfu-cache) |
 ## Trie
 |  |
 | ------- |
