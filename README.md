@@ -108,6 +108,7 @@
 | [1695-maximum-erasure-value](https://github.com/KumkumRathore28/DSA-/tree/master/1695-maximum-erasure-value) |
 | [1710-maximum-units-on-a-truck](https://github.com/KumkumRathore28/DSA-/tree/master/1710-maximum-units-on-a-truck) |
 | [1732-find-the-highest-altitude](https://github.com/KumkumRathore28/DSA-/tree/master/1732-find-the-highest-altitude) |
+| [1748-sum-of-unique-elements](https://github.com/KumkumRathore28/DSA-/tree/master/1748-sum-of-unique-elements) |
 | [1920-build-array-from-permutation](https://github.com/KumkumRathore28/DSA-/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/KumkumRathore28/DSA-/tree/master/1929-concatenation-of-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/KumkumRathore28/DSA-/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
@@ -147,6 +148,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/KumkumRathore28/DSA-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/KumkumRathore28/DSA-/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1695-maximum-erasure-value](https://github.com/KumkumRathore28/DSA-/tree/master/1695-maximum-erasure-value) |
+| [1748-sum-of-unique-elements](https://github.com/KumkumRathore28/DSA-/tree/master/1748-sum-of-unique-elements) |
 ## Math
 |  |
 | ------- |
@@ -372,6 +374,7 @@
 | [0169-majority-element](https://github.com/KumkumRathore28/DSA-/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/KumkumRathore28/DSA-/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/KumkumRathore28/DSA-/tree/master/0912-sort-an-array) |
+| [1748-sum-of-unique-elements](https://github.com/KumkumRathore28/DSA-/tree/master/1748-sum-of-unique-elements) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/KumkumRathore28/DSA-/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Binary Search
 |  |
