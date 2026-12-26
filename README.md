@@ -82,6 +82,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KumkumRathore28/DSA-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/KumkumRathore28/DSA-/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/KumkumRathore28/DSA-/tree/master/0486-predict-the-winner) |
+| [0496-next-greater-element-i](https://github.com/KumkumRathore28/DSA-/tree/master/0496-next-greater-element-i) |
 | [0502-ipo](https://github.com/KumkumRathore28/DSA-/tree/master/0502-ipo) |
 | [0525-contiguous-array](https://github.com/KumkumRathore28/DSA-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/KumkumRathore28/DSA-/tree/master/0560-subarray-sum-equals-k) |
@@ -146,6 +147,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KumkumRathore28/DSA-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/KumkumRathore28/DSA-/tree/master/0451-sort-characters-by-frequency) |
 | [0460-lfu-cache](https://github.com/KumkumRathore28/DSA-/tree/master/0460-lfu-cache) |
+| [0496-next-greater-element-i](https://github.com/KumkumRathore28/DSA-/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/KumkumRathore28/DSA-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/KumkumRathore28/DSA-/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/KumkumRathore28/DSA-/tree/master/0930-binary-subarrays-with-sum) |
@@ -437,6 +439,7 @@
 | [0321-create-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0321-create-maximum-number) |
 | [0394-decode-string](https://github.com/KumkumRathore28/DSA-/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/KumkumRathore28/DSA-/tree/master/0445-add-two-numbers-ii) |
+| [0496-next-greater-element-i](https://github.com/KumkumRathore28/DSA-/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/KumkumRathore28/DSA-/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/KumkumRathore28/DSA-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/KumkumRathore28/DSA-/tree/master/2390-removing-stars-from-a-string) |
@@ -690,6 +693,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/KumkumRathore28/DSA-/tree/master/0042-trapping-rain-water) |
 | [0321-create-maximum-number](https://github.com/KumkumRathore28/DSA-/tree/master/0321-create-maximum-number) |
+| [0496-next-greater-element-i](https://github.com/KumkumRathore28/DSA-/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/KumkumRathore28/DSA-/tree/master/0581-shortest-unsorted-continuous-subarray) |
 ## Database
 |  |
